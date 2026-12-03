@@ -23,7 +23,7 @@ else:
 fullset_done = input("Now lets move on to fullsets, did you carry out any full sets today? Please answer yes or no ").lower()
 if fullset_done == "yes":
    print("To minimise the program and make life easier, we have grouped full sets by prices and they are as follows:")
-   print(" A = represents Classics, hybrids and russian volumes, B = represents all the wispy sets and C = represenets the thick russian volume")
+   print(" A = represents Classics, hybrids and russian volumes, B = represents all the wispy sets and C = represents the thick russian volume")
    for style in full_set:
         print(f"{style.title()}: £{full_set[style]}")
    num_a = int(input("How many As did you do today "))
