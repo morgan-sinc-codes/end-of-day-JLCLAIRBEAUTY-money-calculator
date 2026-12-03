@@ -32,7 +32,7 @@ I grouped the full sets by price to make the code cleaner, less complicated, and
 ## How to run it
 You need Python 3 installed. In the terminal, run:
 
-    python "end of day JLCLAIRBEAUTY money calculator.py"
+    python "End of day JLCLAIRBEAUTY money calculator.py"
 
 ## Ideas for next time
 - Include any add-on appointments
