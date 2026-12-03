@@ -1,4 +1,4 @@
-# This program alows myself as a lash tech to type in how many infils and full sets i have done in a day and get back the exact
+# This program allows me as a lash tech to type in how many infills and full sets I have done in a day and get back the exact
 # amount of money i made.
 
 import os
